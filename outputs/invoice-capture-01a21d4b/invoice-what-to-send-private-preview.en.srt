@@ -1,0 +1,24 @@
+1
+00:00:00,180 --> 00:00:04,400
+They paid half.
+Sixty dollars is still overdue.
+
+2
+00:00:04,650 --> 00:00:09,400
+It was due June tenth.
+We're reviewing on June twelfth.
+
+3
+00:00:09,700 --> 00:00:14,500
+Thank them for the payment,
+give the invoice number,
+
+4
+00:00:14,500 --> 00:00:18,250
+and ask when the remaining sixty dollars
+will arrive.
+
+5
+00:00:18,700 --> 00:00:23,500
+Log June sixteenth
+as your next check-in date.

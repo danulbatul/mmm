@@ -1,0 +1,203 @@
+{
+  "title": "4:17",
+  "shape": "C",
+  "rule": "when someone dies, every clock in their house stops at that minute",
+  "twist": "Noah thinks the stopped clocks are for his sick Grandpa, who is 'staying' in his chair. It was Noah. Clues: Grandpa talks to him but only stares at the mantel (Noah's photo), Mom sets three plates (no plate for Noah, one for living Grandpa), Noah's own watch stopped at 4:17. Mom winds the clock and Noah is gone.",
+  "narration": "In our town, when someone dies, every clock in their house stops at that minute. Until the family winds them, the dead stay home. Old Mr. Hale stopped at six sharp. His wife said he was finally on time. Watch repair here is a very quiet job. I'm Noah. I'm twelve. Last Tuesday, every clock in our house stopped at 4:17. Grandpa's been sick all year. So I knew. He's still here, in his chair. Staying, like the rule says. He talks to me all day. He just stares at the mantel. Mom sets three plates. Hers, Dad's, and one for Grandpa. I haven't been hungry all week anyway. Even my watch stopped at 4:17. Cheap watch. Tonight, Mom picked up the kitchen clock. \"Ready, Dad?\" she asked. Grandpa nodded. He was staring at the mantel again. So I looked too. My school photo. With a black ribbon. Mom turned the key. Tick.",
+  "shots": [
+    {
+      "line": "In our town, when someone dies, every clock in their house stops at that minute.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "day"
+    },
+    {
+      "line": "Until the family winds them, the dead stay home.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "day"
+    },
+    {
+      "line": "Old Mr. Hale stopped at six sharp. His wife said he was finally on time.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "laughing",
+      "camera": "static",
+      "time": "day",
+      "overlay": "6:00"
+    },
+    {
+      "line": "Watch repair here is a very quiet job.",
+      "set": "SHOP",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "I'm Noah. I'm twelve. Last Tuesday, every clock in our house stopped at 4:17.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "shocked",
+      "camera": "wide_establishing",
+      "time": "day",
+      "hud": "4:17"
+    },
+    {
+      "line": "Grandpa's been sick all year. So I knew.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "sad",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "He's still here, in his chair. Staying, like the rule says.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "GRANDPA",
+        "NARRATOR_KID"
+      ],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "day"
+    },
+    {
+      "line": "He talks to me all day. He just stares at the mantel.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "Mom sets three plates. Hers, Dad's, and one for Grandpa.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "MOM",
+        "DAD"
+      ],
+      "expression": "sad",
+      "camera": "static",
+      "time": "night"
+    },
+    {
+      "line": "I haven't been hungry all week anyway.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "Even my watch stopped at 4:17. Cheap watch.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "Tonight, Mom picked up the kitchen clock.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "MOM"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 0.6
+    },
+    {
+      "line": "\"Ready, Dad?\" she asked.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "MOM"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "Grandpa nodded. He was staring at the mantel again.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "crying",
+      "camera": "static",
+      "time": "night"
+    },
+    {
+      "line": "So I looked too.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 0.8
+    },
+    {
+      "line": "My school photo. With a black ribbon.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "night",
+      "pause_before": 1.3,
+      "delivery": "slow"
+    },
+    {
+      "line": "Mom turned the key.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "MOM"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 0.5
+    },
+    {
+      "line": "Tick.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "static",
+      "time": "night",
+      "pause_before": 0.8,
+      "hud": "4:18",
+      "overlay": "4:18"
+    }
+  ],
+  "caption": "Grandpa was never the one staying.",
+  "hashtags": [
+    "inourtown",
+    "3danimation",
+    "sadstory",
+    "plottwist",
+    "animation"
+  ],
+  "account": "rewatch-it",
+  "end_card": "Rewatch it.\nCount the plates."
+}

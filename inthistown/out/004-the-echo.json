@@ -1,0 +1,235 @@
+{
+  "title": "The Echo",
+  "rule": "the night before you leave this world, the lake stops echoing your voice",
+  "twist": "The brother faked his silence, but when Mia yells, her own echo is gone. The dog knew all day.",
+  "narration": "In this town, the night before you leave this world, the lake stops echoing your voice. So every kid learns the rule early. If someone's echo is gone, you don't tell them. You give them one perfect day. I'm Mia. My little brother ran down to the dock and yelled his name. And nothing came back. Nothing. I didn't sleep that night. In the morning, I didn't go to practice. I didn't text my friends. I made him pancakes, burnt ones, the way he likes them. I let him win at every game. Our dog followed me everywhere, whining. I carried him on my shoulders around the whole town, even though he's way too big. He laughed the whole day. At sunset, we went back to the lake. I couldn't stop crying. He grabbed my sleeve. \"Wait. Watch.\" He yelled his name across the water. And it came back. Loud. He'd just been holding his breath the first time. \"You never play with me anymore,\" he said. I laughed so hard I cried. Then I yelled my name too. Nothing came back. He stopped laughing. I didn't tell him what it meant. I just carried him home on my shoulders. The long way.",
+  "shots": [
+    {
+      "line": "In this town, the night before you leave this world, the lake stops echoing your voice.",
+      "set": "LAKE_DOCK",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "night"
+    },
+    {
+      "line": "So every kid learns the rule early.",
+      "set": "SCHOOL_HALL",
+      "characters": [
+        "STRANGER_KID",
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "slow_pan",
+      "time": "day"
+    },
+    {
+      "line": "If someone's echo is gone, you don't tell them. You give them one perfect day.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "day"
+    },
+    {
+      "line": "I'm Mia. My little brother ran down to the dock and yelled his name.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "SIBLING_KID",
+        "NARRATOR_TEEN"
+      ],
+      "expression": "laughing",
+      "camera": "wide_establishing",
+      "time": "night"
+    },
+    {
+      "line": "And nothing came back. Nothing.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "night",
+      "hud": "BROTHER'S ECHO: GONE",
+      "pause_before": 0.9
+    },
+    {
+      "line": "I didn't sleep that night.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "sad",
+      "camera": "static",
+      "time": "night"
+    },
+    {
+      "line": "In the morning, I didn't go to practice. I didn't text my friends.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "morning"
+    },
+    {
+      "line": "I made him pancakes, burnt ones, the way he likes them.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "NARRATOR_TEEN",
+        "SIBLING_KID"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "morning"
+    },
+    {
+      "line": "I let him win at every game. Our dog followed me everywhere, whining.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "SIBLING_KID",
+        "NARRATOR_TEEN"
+      ],
+      "expression": "laughing",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "I carried him on my shoulders around the whole town, even though he's way too big.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_TEEN",
+        "SIBLING_KID"
+      ],
+      "expression": "laughing",
+      "camera": "slow_pan",
+      "time": "day"
+    },
+    {
+      "line": "He laughed the whole day.",
+      "set": "FIELD_SUNSET",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "laughing",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "At sunset, we went back to the lake. I couldn't stop crying.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "NARRATOR_TEEN",
+        "SIBLING_KID"
+      ],
+      "expression": "crying",
+      "camera": "wide_establishing",
+      "time": "sunset"
+    },
+    {
+      "line": "He grabbed my sleeve. \"Wait. Watch.\"",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "sunset",
+      "pause_before": 0.8
+    },
+    {
+      "line": "He yelled his name across the water. And it came back. Loud.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "laughing",
+      "camera": "slow_pan",
+      "time": "sunset",
+      "pause_before": 0.6,
+      "hud": "BROTHER'S ECHO: BACK"
+    },
+    {
+      "line": "He'd just been holding his breath the first time.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "sunset",
+      "pause_before": 0.7
+    },
+    {
+      "line": "\"You never play with me anymore,\" he said.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "sunset"
+    },
+    {
+      "line": "I laughed so hard I cried. Then I yelled my name too.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "NARRATOR_TEEN",
+        "SIBLING_KID"
+      ],
+      "expression": "laughing",
+      "camera": "wide_establishing",
+      "time": "sunset"
+    },
+    {
+      "line": "Nothing came back.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "sunset",
+      "pause_before": 1.4,
+      "delivery": "slow",
+      "hud": "MIA'S ECHO: GONE"
+    },
+    {
+      "line": "He stopped laughing. I didn't tell him what it meant.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "sunset"
+    },
+    {
+      "line": "I just carried him home on my shoulders. The long way.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_TEEN",
+        "SIBLING_KID",
+        "DOG"
+      ],
+      "expression": "sad",
+      "camera": "wide_establishing",
+      "time": "night",
+      "pause_before": 0.6
+    }
+  ],
+  "caption": "He faked it. I didn't.",
+  "hashtags": [
+    "inthistown",
+    "3danimation",
+    "sadstory",
+    "brothers",
+    "animation"
+  ],
+  "account": "in-this-town",
+  "end_card": "Rewatch it.\nWatch the dog."
+}

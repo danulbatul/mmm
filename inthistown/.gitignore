@@ -1,0 +1,6 @@
+.env
+out/voice/
+out/video/
+renders/
+music/placeholder-*.wav
+__pycache__/

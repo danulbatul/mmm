@@ -1,0 +1,18 @@
+1
+00:00:00,250 --> 00:00:03,950
+The glare covers part of the print.
+
+2
+00:00:04,200 --> 00:00:08,950
+Keep the camera still.
+Move the light sideways.
+
+3
+00:00:09,100 --> 00:00:15,950
+Here, thirty degrees still overlaps.
+At sixty, the stripe clears the print.
+
+4
+00:00:16,200 --> 00:00:20,500
+Now you can read the whole label.
+

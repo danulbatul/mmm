@@ -1,0 +1,76 @@
+{
+  "coyote-time": {
+    "title": "Why good platformers let you jump late",
+    "beats": [
+      ["01 / THE MISSED JUMP", "I pressed jump.\nWhy did I fall?", "You press jump at the edge. The game says you were already falling.", "Strict collision", "BEFORE", "late"],
+      ["02 / THE FIX", "Remember the\nlast grounded frame.", "Keep a short timer after the player leaves the ground. While it runs, accept a jump press.", "Grounded → grace window", "THE TIMER", "grace"],
+      ["03 / THE TEST", "Same input.\nClean jump.", "In this example, the input arrives seventy milliseconds after the edge. A hundred-millisecond window catches it.", "70 ms press / 100 ms window", "AFTER", "jump"],
+      ["04 / THE RULE", "Spend the grace\nwindow once.", "Clear the timer when you jump so it cannot give you an extra jump. Try it on a fast ledge first.", "Reset on jump", "TAKEAWAY", "jump"]
+    ]
+  },
+  "jump-buffer": {
+    "title": "The fix for pressing jump before you land",
+    "beats": [
+      ["01 / THE LOST INPUT", "I pressed jump\nbefore I landed.", "Your jump press arrives a little early. You land a frame later, and the game has already forgotten it.", "Airborne press expires", "BEFORE", "early"],
+      ["02 / THE FIX", "Remember the\nlast jump press.", "Give the jump press a short expiration time. On landing, check whether there is still a press in the buffer.", "Press → landing check", "THE BUFFER", "buffer"],
+      ["03 / THE TEST", "Land.\nJump immediately.", "Here the button arrives sixty milliseconds early. A hundred-millisecond buffer keeps it alive until you land.", "60 ms early / 100 ms buffer", "AFTER", "bounce"],
+      ["04 / THE RULE", "Consume it\nonce.", "Clear the buffer when the jump fires. A later landing should require a new press.", "Clear after firing", "TAKEAWAY", "bounce"]
+    ]
+  },
+  "checkpoint-placement": {
+    "title": "Where to put a checkpoint in a platformer",
+    "beats": [
+      ["01 / THE DEATH LOOP", "Your checkpoint\ncan kill players.", "If players respawn inside a moving hazard's path, they can die again before they get a chance to move.", "Spawn intersects sweep", "BEFORE", "hazard"],
+      ["02 / THE FIX", "Give the spawn\nits own safe space.", "Move the checkpoint outside the hazard's entire sweep. Leave enough standing room to see the next move.", "Safe spawn / moving hazard", "THE PLACEMENT", "safe"],
+      ["03 / THE TEST", "Respawn. Wait.\nThen try the jump.", "Stand still through a full hazard cycle after respawning. You should last until you decide to leave the platform.", "Test a full cycle", "AFTER", "safe"],
+      ["04 / THE RULE", "Test the\nrespawn camera.", "Look at what players see on arrival. The next obstacle should be visible while they still have time to react.", "Spawn → cue → obstacle", "TAKEAWAY", "safe"]
+    ]
+  },
+  "late-bus": {
+    "title": "One late bus. What changes?",
+    "series": "late-value",
+    "values": [2, 3, 4, 5, 6],
+    "replace": [6, 20],
+    "beats": [
+      ["01 / FIVE TRIPS", "One late bus.\nWhat moves?", "Five buses ran {values0} minutes late. The middle delay is {median0}.", "Mean {mean0} / median {median0}", "DELAY IN MINUTES", "cards"],
+      ["02 / ONE CHANGE", "The last bus\ntakes {new}.", "Now the last trip takes {new} minutes instead of {old}. Nothing else changes.", "{old} → {new} min", "ONE LATE TRIP", "replace"],
+      ["03 / THE MEAN", "The mean\njumps.", "Add the five delays and divide by five. The mean rises from {mean0} to {mean1} minutes.", "{sum1} ÷ {n} = {mean1}", "SUM ÷ COUNT", "mean"],
+      ["04 / THE MIDDLE", "The middle\nstays put.", "The delays are still in order, and the middle one is still {median1}. One late bus moved the mean, not the median.", "Median {median0} → {median1}", "MIDDLE VALUE", "median"]
+    ]
+  },
+  "move-one-value": {
+    "title": "How far does one change move the average?",
+    "series": "move-mean",
+    "values": [2, 5, 7, 10],
+    "move": [10, 18],
+    "beats": [
+      ["01 / FOUR SCORES", "Four scores.\nOne balance point.", "Four quiz scores: {values0}. Their mean is {mean0}, the point where the dots balance.", "Mean {mean0}", "QUIZ SCORES", "dots"],
+      ["02 / ONE CHANGE", "One score\ngoes up {delta}.", "The top score rises from {old} to {new}. That adds {delta} points to the total.", "{old} → {new}", "ONE CHANGE", "move"],
+      ["03 / THE SHIFT", "The mean moves\n{shift}, not {delta}.", "Those {delta} extra points are shared across {n} scores, so the mean moves {shift}, from {mean0} to {mean1}.", "+{delta} ÷ {n} = +{shift}", "MEAN", "shift"],
+      ["04 / THE RULE", "Change ÷ count.", "Change one value by any amount, and the mean moves by that amount divided by the count.", "Mean {mean0} → {mean1}", "TAKEAWAY", "shift"]
+    ]
+  },
+  "even-median": {
+    "title": "The median of an even number of values",
+    "series": "even-median",
+    "values": [1, 3, 6, 9, 12, 14],
+    "beats": [
+      ["01 / SIX VALUES", "Six values.\nNo middle card.", "Six values in order: {values0}. With an even count, no single value sits in the middle.", "{n} values", "SORTED", "cards"],
+      ["02 / THE MIDDLE PAIR", "Two values\nshare the middle.", "Count in from both ends. {lo} and {hi} are the two middle values.", "Middle pair {lo} and {hi}", "MIDDLE PAIR", "pair"],
+      ["03 / THE MIDPOINT", "Halfway\nbetween them.", "The median is halfway between them. {lo} plus {hi} is {pairsum}, and half of that is {median}.", "({lo} + {hi}) ÷ 2 = {median}", "MIDPOINT", "midpoint"],
+      ["04 / THE RULE", "The median\ncan be new.", "The median, {median}, is not in the list. That is normal with an even count.", "Median {median}", "TAKEAWAY", "midpoint"]
+    ]
+  },
+  "same-mean": {
+    "title": "Same average, different story",
+    "series": "same-mean",
+    "a": [4, 5, 5, 6],
+    "b": [1, 2, 8, 9],
+    "beats": [
+      ["01 / CLASS A", "Class A\nscores close.", "Class A scored {valuesA}. The mean is {meanA}.", "Mean {meanA}", "TWO CLASSES", "rowA"],
+      ["02 / CLASS B", "Class B\nspreads out.", "Class B scored {valuesB}. The mean is also {meanB}.", "Mean {meanB}", "TWO CLASSES", "rowB"],
+      ["03 / SAME MEAN", "Same mean.\nDifferent data.", "Both classes balance at {meanA}. The mean alone can't tell them apart.", "Both means = {meanA}", "MEAN", "means"],
+      ["04 / THE SPREAD", "Check the\nspread too.", "Class A spans {spanA} points. Class B spans {spanB}. Report the spread with the mean.", "Range {spanA} vs {spanB}", "SPREAD", "spread"]
+    ]
+  }
+}

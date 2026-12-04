@@ -1,0 +1,17 @@
+1
+00:00:00,180 --> 00:00:02,950
+Sixty dollars is still overdue.
+
+2
+00:00:03,200 --> 00:00:07,450
+Subtract sixty paid from one hundred twenty billed.
+
+3
+00:00:08,200 --> 00:00:13,200
+The balance is overdue because June tenth is before June twelfth.
+
+4
+00:00:15,200 --> 00:00:22,200
+Enter the full payment. The balance drops to zero
+and the status changes to paid.
+

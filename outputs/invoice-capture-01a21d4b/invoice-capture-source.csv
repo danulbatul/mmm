@@ -1,0 +1,3 @@
+﻿"Invoice","Billed","Paid","Balance","Due","Status","Spacer","Review date"
+"INV-1042","120","60","=B2-C2","=DATE(2026,6,10)","=IF(D2<=0,""Paid"",IF(E2<$H$2,""Overdue"",""Open""))","","=DATE(2026,6,12)"
+"INV-1043","90","90","=B3-C3","=DATE(2026,6,11)","=IF(D3<=0,""Paid"",IF(E3<$H$2,""Overdue"",""Open""))","",""

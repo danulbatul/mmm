@@ -1,0 +1,57 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Media (video, audio, images, 3D scenes and renders)
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.svg
+*.ico
+*.exr
+*.hdr
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.blend
+*.blend1
+*.fbx
+*.glb
+*.gltf
+*.obj
+
+# Archives and build outputs
+*.zip
+*.7z
+*.exe
+*.dll
+dist/
+
+# Tools, environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+inthistown/tools/
+.godot/
+.godot-editor-*/
+.checkpoint-import-check/
+tmp/
+
+# Scratch work folders from the renderer
+reels/pilot_2d/short-*/

@@ -1,0 +1,318 @@
+{
+  "title": "My Turn to Pay",
+  "shape": "B",
+  "rule": "every light you switch on burns your life, minute for minute",
+  "twist": "Dad has burned two and a half years of his life on Leo's hall light. Loophole from the fine print (only the switch-flipper pays, the sun is free): glow stars charged by the sun. It only partly works: they fade after twenty minutes, so Leo secretly turns on his own lamp and pays nine hours a night himself. Planted: the glowing yo-yo on the windowsill, 'the sun is free', 'clicks count'.",
+  "narration": "In this world, every light you switch on burns your life, minute for minute. One hour of lamp, one hour of you. Forever. Only the switch-flipper pays. The sun is free. That's why dads yell about the lights. Mr. Bloom lost three weeks to his fridge. Midnight snacks. I'm Leo. I'm ten. And I'm scared of the dark. So every night since I was four, Dad flips on the hall light. Ten hours a night. He's never yelled once. My yo-yo glows in the dark. Best thing I own. Then, in math class, I did the math. Ten hours. Six years. Almost twenty-two thousand hours. Two and a half years of Dad, gone into a light bulb. That's why he's thirty-four with Grandpa's hair. So I tried sleeping in the dark. I lasted four minutes. Then I screamed. Dad flipped it on. \"Just tonight, bud.\" I unscrewed every bulb in the house. He used a flashlight. Clicks count. Then I saw my yo-yo, glowing on the windowsill. Nobody flipped it on. The sun did. The sun is free. I spent my birthday money on four hundred glow stars. All day, they soak up the sun. All night, they glow. For free. Dad hasn't flipped the hall light in a month. \"My brave guy,\" he says. But glow stars only last twenty minutes. At 9:21, they go out. And it's dark. So I wait for his door to close. And I flip on my lamp. Nine hours a night. Off my life, not his. He's paid enough. Every night at 9:21, it's my turn to pay.",
+  "shots": [
+    {
+      "line": "In this world, every light you switch on burns your life, minute for minute.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "night"
+    },
+    {
+      "line": "One hour of lamp, one hour of you. Forever.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "night",
+      "overlay": "1 HOUR = 1 HOUR"
+    },
+    {
+      "line": "Only the switch-flipper pays. The sun is free.",
+      "set": "FIELD_SUNSET",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "sunset"
+    },
+    {
+      "line": "That's why dads yell about the lights.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "angry",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "Mr. Bloom lost three weeks to his fridge. Midnight snacks.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "shocked",
+      "camera": "static",
+      "time": "night",
+      "overlay": "-3 WEEKS"
+    },
+    {
+      "line": "I'm Leo. I'm ten. And I'm scared of the dark.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "scared",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "So every night since I was four, Dad flips on the hall light.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "DAD",
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "night"
+    },
+    {
+      "line": "Ten hours a night. He's never yelled once.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "night",
+      "hud": "DAD: 10 HRS A NIGHT"
+    },
+    {
+      "line": "My yo-yo glows in the dark. Best thing I own.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "Then, in math class, I did the math.",
+      "set": "SCHOOL_CLASSROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "day",
+      "pause_before": 0.6
+    },
+    {
+      "line": "Ten hours. Six years. Almost twenty-two thousand hours.",
+      "set": "SCHOOL_CLASSROOM",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "day",
+      "hud": "DAD: -21,900 HRS"
+    },
+    {
+      "line": "Two and a half years of Dad, gone into a light bulb.",
+      "set": "SCHOOL_CLASSROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "day",
+      "hud": "DAD: -2.5 YEARS",
+      "overlay": "2.5 YEARS"
+    },
+    {
+      "line": "That's why he's thirty-four with Grandpa's hair.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "morning"
+    },
+    {
+      "line": "So I tried sleeping in the dark.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "scared",
+      "camera": "static",
+      "time": "night"
+    },
+    {
+      "line": "I lasted four minutes. Then I screamed.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "Dad flipped it on. \"Just tonight, bud.\"",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "I unscrewed every bulb in the house. He used a flashlight. Clicks count.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "DAD",
+        "NARRATOR_KID"
+      ],
+      "expression": "neutral",
+      "camera": "static",
+      "time": "night",
+      "overlay": "CLICKS COUNT"
+    },
+    {
+      "line": "Then I saw my yo-yo, glowing on the windowsill.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "night",
+      "pause_before": 0.8
+    },
+    {
+      "line": "Nobody flipped it on. The sun did. The sun is free.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "I spent my birthday money on four hundred glow stars.",
+      "set": "SHOP",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "day",
+      "hud": "STARS: 400"
+    },
+    {
+      "line": "All day, they soak up the sun. All night, they glow. For free.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "night"
+    },
+    {
+      "line": "Dad hasn't flipped the hall light in a month.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "night",
+      "hud": "DAD: 0 HRS A NIGHT"
+    },
+    {
+      "line": "\"My brave guy,\" he says.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "DAD",
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "But glow stars only last twenty minutes.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 1.2,
+      "delivery": "slow"
+    },
+    {
+      "line": "At 9:21, they go out. And it's dark.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "night",
+      "hud": "9:21 PM"
+    },
+    {
+      "line": "So I wait for his door to close. And I flip on my lamp.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 0.5
+    },
+    {
+      "line": "Nine hours a night. Off my life, not his.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "night",
+      "hud": "LEO: -9 HRS A NIGHT"
+    },
+    {
+      "line": "He's paid enough.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "sad",
+      "camera": "static",
+      "time": "night",
+      "pause_before": 0.6
+    },
+    {
+      "line": "Every night at 9:21, it's my turn to pay.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "night",
+      "pause_before": 0.6
+    }
+  ],
+  "caption": "Dad thinks I'm brave now.",
+  "hashtags": [
+    "inthisworld",
+    "3danimation",
+    "sadstory",
+    "dad",
+    "animation"
+  ],
+  "account": "in-this-world",
+  "end_card": "Would you tell your dad?\nTell me in the comments."
+}

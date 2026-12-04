@@ -1,0 +1,18 @@
+1
+00:00:00,180 --> 00:00:03,950
+$450 for six hours of design?
+
+2
+00:00:04,200 --> 00:00:09,800
+After $30 in costs, six hours
+would pay $70 an hour.
+
+3
+00:00:10,200 --> 00:00:16,980
+Add 1 hour of calls, 2 of revisions,
+and 1 for handoff. That is 10 hours.
+
+4
+00:00:17,200 --> 00:00:23,950
+Now it pays $42 an hour.
+For $50 an hour, the quote is $530.

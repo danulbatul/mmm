@@ -1,0 +1,55 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="sky-sunset.png" id="1_sky"]
+[ext_resource type="Texture2D" path="skyline-far.png" id="2_far"]
+[ext_resource type="Texture2D" path="skyline-mid.png" id="3_mid"]
+[ext_resource type="Texture2D" path="skyline-front.png" id="4_front"]
+[ext_resource type="Texture2D" path="utility-lines.png" id="5_wires"]
+
+[node name="Skyline" type="Node2D"]
+
+[node name="FixedSky" type="CanvasLayer" parent="."]
+layer = -2
+
+[node name="Sky" type="Sprite2D" parent="FixedSky"]
+texture = ExtResource("1_sky")
+centered = false
+
+[node name="ScrollingSkyline" type="CanvasLayer" parent="."]
+layer = -1
+follow_viewport_enabled = true
+
+[node name="Far" type="Parallax2D" parent="ScrollingSkyline"]
+scroll_scale = Vector2(0.1, 0)
+repeat_size = Vector2(2275, 0)
+
+[node name="Sprite" type="Sprite2D" parent="ScrollingSkyline/Far"]
+texture = ExtResource("2_far")
+centered = false
+
+[node name="Middle" type="Parallax2D" parent="ScrollingSkyline"]
+scroll_scale = Vector2(0.28, 0)
+repeat_size = Vector2(2326, 0)
+
+[node name="Sprite" type="Sprite2D" parent="ScrollingSkyline/Middle"]
+texture = ExtResource("3_mid")
+centered = false
+
+[node name="Front" type="Parallax2D" parent="ScrollingSkyline"]
+scroll_scale = Vector2(0.52, 0)
+repeat_size = Vector2(2275, 0)
+
+[node name="Sprite" type="Sprite2D" parent="ScrollingSkyline/Front"]
+texture = ExtResource("4_front")
+centered = false
+
+[node name="UtilityLines" type="Parallax2D" parent="ScrollingSkyline"]
+scroll_scale = Vector2(0.52, 0)
+repeat_size = Vector2(1020, 0)
+
+[node name="Sprite" type="Sprite2D" parent="ScrollingSkyline/UtilityLines"]
+texture_repeat = 2
+texture = ExtResource("5_wires")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1020, 540)

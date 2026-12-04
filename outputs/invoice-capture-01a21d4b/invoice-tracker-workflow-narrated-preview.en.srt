@@ -1,0 +1,23 @@
+1
+00:00:00,200 --> 00:00:03,659
+Half paid.
+$60 overdue.
+
+2
+00:00:04,200 --> 00:00:08,069
+The workbook fills in the client,
+invoice number, and balance.
+
+3
+00:00:11,200 --> 00:00:14,104
+Set the next review for June 16.
+
+4
+00:00:17,200 --> 00:00:20,659
+Mark it paid.
+The reminder clears.
+
+5
+00:00:21,100 --> 00:00:23,249
+Try the sample workbook.
+

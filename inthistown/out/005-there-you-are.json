@@ -1,0 +1,330 @@
+{
+  "title": "There You Are",
+  "shape": "B",
+  "rule": "when someone forgets you, you vanish for them",
+  "twist": "Grandma's hands still remember the song she taught Nora; while Nora plays it, Grandma can see her again.",
+  "narration": "In this world, when someone forgets you, you vanish. Not for everyone. Just for them. They look right at you and see an empty chair. So people work really hard at being remembered. Uncle Ray wears the same orange jacket every single day, so his boss won't forget him. Mrs. Kim at the bakery says everyone's name twice. Just in case. And nobody has ever vanished for a dog. Dogs don't forget anyone. I'm Leo. I'm ten. Grandma taught me piano before my feet could reach the pedals. Same song every time. Left hand, right hand. \"Slow down,\" she'd say. \"Good things take their time.\" Then Grandma started forgetting. First the mailman. He vanished right in the middle of saying hi. She just closed the door. Then Uncle Ray. Orange jacket and all. Then Mom, for a whole Tuesday. Mom cried in the car. And one morning, Grandma looked at my chair and said, \"Who set an extra plate?\" I tried everything. I wore her old scarf. I said my name twice, like Mrs. Kim. I stood right in front of her and waved. She looked straight through me, and asked the room where the jam was. But then I noticed something. Every night at seven, when the radio played old songs, Grandma tapped her fingers on the table. Left hand, right hand. Here's the thing about forgetting. Your head forgets. Your hands don't. So I sat down at the piano, and I played our song. Slow. The way she taught me. Halfway through, her fingers stopped tapping. She turned around. She looked right at me. \"There you are,\" she said. It only lasts as long as the song. Three minutes and twelve seconds. Then I'm an extra plate again. So every night at seven, I play it. Slower. And slower. Last night, I got it to six minutes. Good things take their time.",
+  "shots": [
+    {
+      "line": "In this world, when someone forgets you, you vanish.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "day"
+    },
+    {
+      "line": "Not for everyone. Just for them.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON",
+        "STRANGER_KID"
+      ],
+      "expression": "neutral",
+      "camera": "slow_pan",
+      "time": "day"
+    },
+    {
+      "line": "They look right at you and see an empty chair.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "day"
+    },
+    {
+      "line": "So people work really hard at being remembered.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "day"
+    },
+    {
+      "line": "Uncle Ray wears the same orange jacket every single day, so his boss won't forget him.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "Mrs. Kim at the bakery says everyone's name twice. Just in case.",
+      "set": "SHOP",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "And nobody has ever vanished for a dog. Dogs don't forget anyone.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "DOG"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "I'm Leo. I'm ten.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "day",
+      "hud": "GRANDMA SEES LEO: YES"
+    },
+    {
+      "line": "Grandma taught me piano before my feet could reach the pedals.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "GRANDMA",
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "Same song every time. Left hand, right hand.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "GRANDMA",
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "\"Slow down,\" she'd say. \"Good things take their time.\"",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "GRANDMA"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "Then Grandma started forgetting.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "GRANDMA"
+      ],
+      "expression": "sad",
+      "camera": "slow_push_in",
+      "time": "day",
+      "pause_before": 0.6
+    },
+    {
+      "line": "First the mailman. He vanished right in the middle of saying hi. She just closed the door.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "TOWNSPERSON",
+        "GRANDMA"
+      ],
+      "expression": "shocked",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "Then Uncle Ray. Orange jacket and all.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "GRANDMA"
+      ],
+      "expression": "neutral",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "Then Mom, for a whole Tuesday. Mom cried in the car.",
+      "set": "STREET",
+      "characters": [
+        "MOM"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "sunset"
+    },
+    {
+      "line": "And one morning, Grandma looked at my chair and said, \"Who set an extra plate?\"",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "GRANDMA",
+        "NARRATOR_KID"
+      ],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "morning",
+      "pause_before": 0.5
+    },
+    {
+      "line": "I tried everything. I wore her old scarf. I said my name twice, like Mrs. Kim.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "sad",
+      "camera": "static",
+      "time": "day",
+      "pause_before": 0.8,
+      "hud": "GRANDMA SEES LEO: NO"
+    },
+    {
+      "line": "I stood right in front of her and waved. She looked straight through me, and asked the room where the jam was.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "NARRATOR_KID",
+        "GRANDMA"
+      ],
+      "expression": "crying",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "But then I noticed something.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 0.6
+    },
+    {
+      "line": "Every night at seven, when the radio played old songs, Grandma tapped her fingers on the table. Left hand, right hand.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "GRANDMA"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "Here's the thing about forgetting. Your head forgets. Your hands don't.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "GRANDMA"
+      ],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "night",
+      "overlay": "HANDS DON'T FORGET."
+    },
+    {
+      "line": "So I sat down at the piano, and I played our song. Slow. The way she taught me.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "sad",
+      "camera": "wide_establishing",
+      "time": "night"
+    },
+    {
+      "line": "Halfway through, her fingers stopped tapping. She turned around. She looked right at me.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "GRANDMA"
+      ],
+      "expression": "shocked",
+      "camera": "slow_push_in",
+      "time": "night",
+      "pause_before": 0.5
+    },
+    {
+      "line": "\"There you are,\" she said.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "GRANDMA",
+        "NARRATOR_KID"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 1.5,
+      "delivery": "slow",
+      "hud": "GRANDMA SEES LEO: YES"
+    },
+    {
+      "line": "It only lasts as long as the song. Three minutes and twelve seconds.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "NARRATOR_KID",
+        "GRANDMA"
+      ],
+      "expression": "sad",
+      "camera": "static",
+      "time": "night",
+      "overlay": "3:12"
+    },
+    {
+      "line": "Then I'm an extra plate again.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [],
+      "expression": "sad",
+      "camera": "slow_push_in",
+      "time": "night",
+      "hud": "GRANDMA SEES LEO: NO"
+    },
+    {
+      "line": "So every night at seven, I play it. Slower. And slower.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "NARRATOR_KID",
+        "GRANDMA"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "night",
+      "pause_before": 0.4
+    },
+    {
+      "line": "Last night, I got it to six minutes.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "GRANDMA",
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "night",
+      "overlay": "6:00",
+      "hud": "GRANDMA SEES LEO: YES"
+    },
+    {
+      "line": "Good things take their time.",
+      "set": "NIGHT_SKY",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_pan",
+      "time": "night",
+      "pause_before": 0.8
+    }
+  ],
+  "caption": "Your head forgets. Your hands don't.",
+  "hashtags": [
+    "inthisworld",
+    "3danimation",
+    "sadstory",
+    "grandma",
+    "animation"
+  ],
+  "account": "in-this-world",
+  "end_card": "Rewatch it.\nWatch her hands."
+}

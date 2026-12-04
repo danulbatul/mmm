@@ -1,0 +1,8 @@
+* text=auto
+*.pdf binary
+*.xlsx binary
+*.pptx binary
+*.docx binary
+*.odt binary
+*.rbxm binary
+*.rbxl binary

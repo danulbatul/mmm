@@ -1,0 +1,312 @@
+{
+  "title": "Love, Dad",
+  "shape": "A",
+  "rule": "on your last day, your name fades off everything you ever signed",
+  "twist": "Mia hides Dad's fading signatures and gives him a perfect day, but he had worked it out from how she acted (no questions about skipping school, the pancakes) and spent his last day signing 24 birthday cards for her. You can't see your own name fade, so he never saw them go blank. Clues: he never asks why, he borrows three pens, ink on his fingers.",
+  "narration": "In this town, on your last day, your name fades off everything you ever signed. Everyone can see it. Everyone except you. Mr. Okafor signs a banana every morning, just to check. He hates bananas. And there's one rule. Never tell them. I'm Mia. I'm sixteen. Dad signed every permission slip I ever had. He always signs it just \"Dad.\" That counts. On Tuesday, I opened my old lunchbox. Forty notes. \"Love, Dad.\" And every \"Dad\" was going gray. So I skipped school. He didn't ask why. I made pancakes. I never make pancakes. He let me drive his truck to the lake. Badly. He laughed so hard he cried. All day, he kept borrowing pens. Three by noon. Ink all over his fingers. I figured he was doing a crossword. At sunset, he handed me a shoebox. \"One for each birthday,\" he said. Cards. Seventeen. Eighteen. All the way to forty. Every one signed, \"Love, Dad.\" He knew. He spent his whole last day writing them. And while he watched me smile, the ink went gray in my hands. Then white. Then nothing. He couldn't see it. And I couldn't tell him. \"Good?\" he asked. \"Perfect,\" I said. He was gone by morning. I'm seventeen now. I opened the first one. It just says \"Love,\" and then nothing.",
+  "shots": [
+    {
+      "line": "In this town, on your last day, your name fades off everything you ever signed.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "morning"
+    },
+    {
+      "line": "Everyone can see it. Everyone except you.",
+      "set": "STREET",
+      "characters": [
+        "CROWD"
+      ],
+      "expression": "neutral",
+      "camera": "slow_pan",
+      "time": "morning"
+    },
+    {
+      "line": "Mr. Okafor signs a banana every morning, just to check.",
+      "set": "SHOP",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "laughing",
+      "camera": "static",
+      "time": "morning"
+    },
+    {
+      "line": "He hates bananas.",
+      "set": "SHOP",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "morning"
+    },
+    {
+      "line": "And there's one rule. Never tell them.",
+      "set": "STREET",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "day",
+      "overlay": "NEVER TELL THEM"
+    },
+    {
+      "line": "I'm Mia. I'm sixteen. Dad signed every permission slip I ever had.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "NARRATOR_TEEN",
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "morning",
+      "hud": "TUESDAY 7:10 AM"
+    },
+    {
+      "line": "He always signs it just \"Dad.\" That counts.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "morning"
+    },
+    {
+      "line": "On Tuesday, I opened my old lunchbox. Forty notes. \"Love, Dad.\"",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "morning",
+      "hud": "NOTES: 40"
+    },
+    {
+      "line": "And every \"Dad\" was going gray.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [],
+      "expression": "shocked",
+      "camera": "slow_push_in",
+      "time": "morning",
+      "pause_before": 0.6
+    },
+    {
+      "line": "So I skipped school. He didn't ask why.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_TEEN",
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "morning"
+    },
+    {
+      "line": "I made pancakes. I never make pancakes.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "NARRATOR_TEEN",
+        "DAD"
+      ],
+      "expression": "laughing",
+      "camera": "static",
+      "time": "morning"
+    },
+    {
+      "line": "He let me drive his truck to the lake. Badly.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_TEEN",
+        "DAD"
+      ],
+      "expression": "laughing",
+      "camera": "slow_pan",
+      "time": "day",
+      "hud": "10:30 AM"
+    },
+    {
+      "line": "He laughed so hard he cried.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "laughing",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "All day, he kept borrowing pens.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "neutral",
+      "camera": "static",
+      "time": "day",
+      "hud": "PENS: 1"
+    },
+    {
+      "line": "Three by noon. Ink all over his fingers.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "day",
+      "hud": "PENS: 3"
+    },
+    {
+      "line": "I figured he was doing a crossword.",
+      "set": "LAKE_DOCK",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "At sunset, he handed me a shoebox.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "DAD",
+        "NARRATOR_TEEN"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "sunset",
+      "hud": "6:52 PM",
+      "pause_before": 0.6
+    },
+    {
+      "line": "\"One for each birthday,\" he said.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "sunset"
+    },
+    {
+      "line": "Cards. Seventeen. Eighteen. All the way to forty.",
+      "set": "HOUSE_PORCH",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_pan",
+      "time": "sunset",
+      "hud": "CARDS: 24"
+    },
+    {
+      "line": "Every one signed, \"Love, Dad.\"",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "sunset"
+    },
+    {
+      "line": "He knew. He spent his whole last day writing them.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "sunset",
+      "pause_before": 1.3,
+      "delivery": "slow"
+    },
+    {
+      "line": "And while he watched me smile, the ink went gray in my hands.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "sunset",
+      "pause_before": 0.5
+    },
+    {
+      "line": "Then white. Then nothing.",
+      "set": "HOUSE_PORCH",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "sunset",
+      "overlay": "LOVE,"
+    },
+    {
+      "line": "He couldn't see it. And I couldn't tell him.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "DAD",
+        "NARRATOR_TEEN"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "sunset"
+    },
+    {
+      "line": "\"Good?\" he asked. \"Perfect,\" I said.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "NARRATOR_TEEN",
+        "DAD"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "sunset"
+    },
+    {
+      "line": "He was gone by morning.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "dawn",
+      "pause_before": 0.8,
+      "hud": ""
+    },
+    {
+      "line": "I'm seventeen now. I opened the first one.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "day",
+      "hud": "AGE 17"
+    },
+    {
+      "line": "It just says \"Love,\" and then nothing.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "day",
+      "pause_before": 0.8
+    }
+  ],
+  "caption": "He spent his last day signing them.",
+  "hashtags": [
+    "inthistown",
+    "3danimation",
+    "sadstory",
+    "dad",
+    "animation"
+  ],
+  "account": "in-this-town",
+  "end_card": "Would you have told him?\nTell me in the comments."
+}

@@ -1,0 +1,86 @@
+{
+  "in-this-town": {
+    "hero": "Mia",
+    "age": 16,
+    "shape": "A",
+    "opener": "In this town",
+    "voice": "en-US-AvaMultilingualNeural",
+    "cap_style": "yellow",
+    "cap_words": 2,
+    "music": "",
+    "music_db": -6,
+    "channels": {
+      "tiktok": "",
+      "instagram": "",
+      "youtube": "cmwv423th0001pc7jvso3b4s0"
+    },
+    "post_times": [
+      "19:00"
+    ],
+    "style": "stylized low-poly 3D animation still, blocky toy-like characters with simple cute 2D faces, soft global illumination, warm cinematic colours",
+    "hero_look": "a 16-year-old girl with a short brown bob and a yellow hoodie"
+  },
+  "in-this-world": {
+    "hero": "Leo",
+    "age": 10,
+    "shape": "B",
+    "opener": "In this world",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "cap_style": "outline",
+    "cap_words": 1,
+    "music": "",
+    "music_db": -6,
+    "channels": {
+      "tiktok": "",
+      "instagram": "",
+      "youtube": "cmwv48g320003pc7j9rnkkay3"
+    },
+    "post_times": [
+      "18:00"
+    ],
+    "style": "Roblox-style 3D render, blocky avatar characters with classic smiley-style 2D faces, cozy colourful interiors, soft lighting",
+    "hero_look": "a 10-year-old boy with spiky black hair and a red t-shirt"
+  },
+  "rewatch-it": {
+    "hero": "Noah",
+    "age": 12,
+    "shape": "C",
+    "opener": "In our town",
+    "voice": "en-US-BrianMultilingualNeural",
+    "cap_style": "pill",
+    "cap_words": 2,
+    "music": "",
+    "music_db": -7,
+    "channels": {
+      "tiktok": "",
+      "instagram": "",
+      "youtube": ""
+    },
+    "post_times": [
+      "20:00"
+    ],
+    "style": "voxel 3D animation still, Minecraft-like cube characters with simple 2D faces, pastel colours, soft light",
+    "hero_look": "a 12-year-old boy with brown hair and a blue t-shirt"
+  },
+  "the-dome": {
+    "hero": "Blue",
+    "age": 13,
+    "shape": "D",
+    "opener": "",
+    "voice": "en-AU-WilliamMultilingualNeural",
+    "cap_style": "outline",
+    "cap_words": 1,
+    "music": "",
+    "music_db": -6,
+    "channels": {
+      "tiktok": "",
+      "instagram": "",
+      "youtube": ""
+    },
+    "post_times": [
+      "17:00"
+    ],
+    "style": "3D cartoon render, round-headed simple cartoon people with dot eyes, city under a giant glass dome, muted colours",
+    "hero_look": "a 13-year-old boy with messy brown hair, a blue jacket and a brass meter on his chest"
+  }
+}

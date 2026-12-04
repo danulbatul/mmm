@@ -1,0 +1,331 @@
+{
+  "title": "The Floor Forgets",
+  "shape": "B",
+  "rule": "the floor forgets you if you stop moving",
+  "twist": "The loophole (carry Grandpa so the floor can't forget him) only works because he weighs almost nothing, which means it's his last day. Leo walks him out of town, the first person ever to make it out, and Grandpa finally gets to sit still. Clues: nobody owns a scale, his footprints get shallower, \"Nobody's ever walked out of this town.\"",
+  "narration": "In this town, the floor forgets you if you stop moving. Three seconds. Then you fall through. So nobody stands still. Babies sleep in rocking cribs. And on your last day, you weigh almost nothing. Nobody here owns a scale. I'm Leo. I'm ten. Grandpa walks me to school. Red stripes only. Red is safe. Green is not. Four thousand steps, and he's never stopped once. \"Feet busy, Leo,\" he says. This winter, Grandpa got slow. At the corner, he stopped for breath. One second. Two. I yanked his sleeve so hard he laughed. His footprints in the snow got shallower. \"Nobody's ever walked out of this town,\" he said. One morning, he stopped in the road. One. Two. I didn't pull him. I picked him up. The floor can't forget what isn't on it. He weighed almost nothing. He already knew. I didn't go home. I walked. Past the last red stripe. All night. Eleven miles. At sunrise, the road ended. Then green grass. I stepped on it. Nothing happened. I set him down. He sat. First time in seventy-one years. \"Feet busy, Leo,\" he whispered. And then his weren't. I made it out. Nobody else in this town ever has. Out here, the ground remembers you. Even when you stop.",
+  "shots": [
+    {
+      "line": "In this town, the floor forgets you if you stop moving.",
+      "set": "STREET",
+      "characters": [
+        "CROWD"
+      ],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "day"
+    },
+    {
+      "line": "Three seconds. Then you fall through.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "day",
+      "overlay": "3 SECONDS"
+    },
+    {
+      "line": "So nobody stands still. Babies sleep in rocking cribs.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "MOM"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "night"
+    },
+    {
+      "line": "And on your last day, you weigh almost nothing.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "day"
+    },
+    {
+      "line": "Nobody here owns a scale.",
+      "set": "SHOP",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "laughing",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "I'm Leo. I'm ten. Grandpa walks me to school.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_KID",
+        "GRANDPA"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "morning",
+      "hud": "GRANDPA: NEVER STOPPED"
+    },
+    {
+      "line": "Red stripes only. Red is safe. Green is not.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_KID",
+        "GRANDPA"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "morning",
+      "overlay": "RED = SAFE"
+    },
+    {
+      "line": "Four thousand steps, and he's never stopped once.",
+      "set": "STREET",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "smile",
+      "camera": "slow_pan",
+      "time": "morning",
+      "overlay": "4,000 STEPS"
+    },
+    {
+      "line": "\"Feet busy, Leo,\" he says.",
+      "set": "STREET",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "morning"
+    },
+    {
+      "line": "This winter, Grandpa got slow.",
+      "set": "STREET",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "sad",
+      "camera": "slow_push_in",
+      "time": "day",
+      "pause_before": 0.6
+    },
+    {
+      "line": "At the corner, he stopped for breath. One second. Two.",
+      "set": "STREET",
+      "characters": [
+        "GRANDPA",
+        "NARRATOR_KID"
+      ],
+      "expression": "scared",
+      "camera": "close_up",
+      "time": "day",
+      "hud": "GRANDPA STILL: 2 SEC"
+    },
+    {
+      "line": "I yanked his sleeve so hard he laughed.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_KID",
+        "GRANDPA"
+      ],
+      "expression": "laughing",
+      "camera": "static",
+      "time": "day",
+      "hud": "GRANDPA STILL: 0 SEC"
+    },
+    {
+      "line": "His footprints in the snow got shallower.",
+      "set": "STREET",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "\"Nobody's ever walked out of this town,\" he said.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "neutral",
+      "camera": "static",
+      "time": "sunset"
+    },
+    {
+      "line": "One morning, he stopped in the road. One. Two.",
+      "set": "STREET",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "morning",
+      "pause_before": 0.6,
+      "hud": "GRANDPA STILL: 2 SEC"
+    },
+    {
+      "line": "I didn't pull him. I picked him up.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_KID",
+        "GRANDPA"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "morning",
+      "hud": "GRANDPA STILL: 0 SEC"
+    },
+    {
+      "line": "The floor can't forget what isn't on it.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_KID",
+        "GRANDPA"
+      ],
+      "expression": "neutral",
+      "camera": "static",
+      "time": "morning"
+    },
+    {
+      "line": "He weighed almost nothing.",
+      "set": "STREET",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "morning",
+      "pause_before": 1.2,
+      "delivery": "slow"
+    },
+    {
+      "line": "He already knew.",
+      "set": "STREET",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "morning",
+      "pause_before": 0.5
+    },
+    {
+      "line": "I didn't go home. I walked.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_KID",
+        "GRANDPA"
+      ],
+      "expression": "sad",
+      "camera": "wide_establishing",
+      "time": "sunset",
+      "pause_before": 0.6,
+      "hud": "MILES: 0"
+    },
+    {
+      "line": "Past the last red stripe. All night. Eleven miles.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_KID",
+        "GRANDPA"
+      ],
+      "expression": "sad",
+      "camera": "slow_pan",
+      "time": "night",
+      "hud": "MILES: 11"
+    },
+    {
+      "line": "At sunrise, the road ended. Then green grass.",
+      "set": "FIELD_SUNSET",
+      "characters": [
+        "NARRATOR_KID",
+        "GRANDPA"
+      ],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "dawn",
+      "pause_before": 0.6
+    },
+    {
+      "line": "I stepped on it. Nothing happened.",
+      "set": "FIELD_SUNSET",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "dawn"
+    },
+    {
+      "line": "I set him down. He sat. First time in seventy-one years.",
+      "set": "FIELD_SUNSET",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "dawn",
+      "overlay": "71 YEARS",
+      "hud": ""
+    },
+    {
+      "line": "\"Feet busy, Leo,\" he whispered.",
+      "set": "FIELD_SUNSET",
+      "characters": [
+        "GRANDPA"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "dawn",
+      "pause_before": 0.8,
+      "delivery": "slow"
+    },
+    {
+      "line": "And then his weren't.",
+      "set": "FIELD_SUNSET",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "dawn",
+      "pause_before": 1.0,
+      "delivery": "slow"
+    },
+    {
+      "line": "I made it out. Nobody else in this town ever has.",
+      "set": "FIELD_SUNSET",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "sad",
+      "camera": "wide_establishing",
+      "time": "dawn",
+      "pause_before": 0.8,
+      "overlay": "YOU MADE IT OUT"
+    },
+    {
+      "line": "Out here, the ground remembers you. Even when you stop.",
+      "set": "FIELD_SUNSET",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "dawn",
+      "pause_before": 0.6
+    }
+  ],
+  "caption": "Seventy-one years. He finally got to sit down.",
+  "hashtags": [
+    "inthisworld",
+    "3danimation",
+    "sadstory",
+    "grandpa",
+    "roblox",
+    "obby"
+  ],
+  "account": "in-this-world",
+  "end_card": "Play it.\nDon't stop moving."
+}

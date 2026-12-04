@@ -1,0 +1,33 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="skyline.tscn" id="1_skyline"]
+[ext_resource type="Script" path="demo.gd" id="2_demo"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_instructions"]
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+bg_color = Color(0.1, 0.064, 0.17, 0.88)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="SkylineDemo" type="Node2D"]
+script = ExtResource("2_demo")
+
+[node name="Skyline" parent="." instance=ExtResource("1_skyline")]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0
+
+[node name="Interface" type="CanvasLayer" parent="."]
+
+[node name="Instructions" type="Label" parent="Interface"]
+offset_left = 18.0
+offset_top = 18.0
+theme_override_colors/font_color = Color(1, 0.94, 0.85, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_instructions")
+text = "← / →  Move camera     Space  Play or pause     Home  Reset"

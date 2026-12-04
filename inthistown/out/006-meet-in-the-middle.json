@@ -1,0 +1,275 @@
+{
+  "title": "Meet in the Middle",
+  "shape": "B",
+  "rule": "every time you say 'I love you' and mean it, you get one inch shorter",
+  "twist": "Dad said it every birthday and the night Leo broke his arm, always while Leo slept. His shrinking height proves it. Leo says it back, so now they shrink together. Grandma, always mentioned in past tense, used her last inch on Leo.",
+  "narration": "In this world, every time you say \"I love you,\" you get one inch shorter. That's why grown-ups are so tall. Most of them stopped saying it years ago. My grandma was four foot two. She said it to everyone. The bus driver. Her plants. The weather. People at the bank say it to their money all day. They never shrink. It only counts if it's true. I'm Leo. I'm ten. And my dad was always the tallest man in town. When I was little, he had to duck through every door in our house. Dad has never said it. Not once. Not on my birthday. Not when I broke my arm. He says other stuff. \"Wear your jacket.\" \"Did you eat?\" \"Proud of you, bud.\" I told myself it was fine. Some dads just stay tall. Every birthday, we mark my height on the kitchen door. Dad's too, as a joke. This birthday, I noticed something. My lines were going up. Dad's lines were going down. Six foot eight. Six foot three. Five foot ten. \"Must be the floor,\" Dad said. That night, I pretended to be asleep. The door opened. Dad didn't have to duck anymore. He sat on my bed, fixed my blanket, and whispered it. \"I love you, buddy.\" Eleven inches. Every birthday. The night I broke my arm. Every time I thought he didn't. So I opened my eyes. \"I love you too, Dad.\" Now we're both getting shorter. Grandma used to say that at this rate, we'd meet in the middle. She said it to me, right before her last \"I love you.\"",
+  "shots": [
+    {
+      "line": "In this world, every time you say \"I love you,\" you get one inch shorter.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "day"
+    },
+    {
+      "line": "That's why grown-ups are so tall. Most of them stopped saying it years ago.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "slow_pan",
+      "time": "day"
+    },
+    {
+      "line": "My grandma was four foot two. She said it to everyone. The bus driver. Her plants. The weather.",
+      "set": "STREET",
+      "characters": [
+        "GRANDMA"
+      ],
+      "expression": "laughing",
+      "camera": "static",
+      "time": "day",
+      "overlay": "GRANDMA: 4 FT 2"
+    },
+    {
+      "line": "People at the bank say it to their money all day. They never shrink. It only counts if it's true.",
+      "set": "SHOP",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "I'm Leo. I'm ten. And my dad was always the tallest man in town.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "NARRATOR_KID",
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "morning",
+      "hud": "DAD: TALLEST IN TOWN"
+    },
+    {
+      "line": "When I was little, he had to duck through every door in our house.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "neutral",
+      "camera": "static",
+      "time": "morning"
+    },
+    {
+      "line": "Dad has never said it. Not once. Not on my birthday. Not when I broke my arm.",
+      "set": "HOSPITAL_ROOM",
+      "characters": [
+        "DAD",
+        "NARRATOR_KID"
+      ],
+      "expression": "sad",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "He says other stuff. \"Wear your jacket.\" \"Did you eat?\" \"Proud of you, bud.\"",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "morning"
+    },
+    {
+      "line": "I told myself it was fine. Some dads just stay tall.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "Every birthday, we mark my height on the kitchen door. Dad's too, as a joke.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "DAD",
+        "NARRATOR_KID"
+      ],
+      "expression": "laughing",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "This birthday, I noticed something.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "day",
+      "pause_before": 0.6
+    },
+    {
+      "line": "My lines were going up. Dad's lines were going down.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "day"
+    },
+    {
+      "line": "Six foot eight. Six foot three. Five foot ten.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "day",
+      "hud": "DAD: 5 FT 10",
+      "overlay": "-10 INCHES"
+    },
+    {
+      "line": "\"Must be the floor,\" Dad said.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "That night, I pretended to be asleep.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "neutral",
+      "camera": "static",
+      "time": "night",
+      "pause_before": 0.5
+    },
+    {
+      "line": "The door opened. Dad didn't have to duck anymore.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "night"
+    },
+    {
+      "line": "He sat on my bed, fixed my blanket, and whispered it.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "DAD",
+        "NARRATOR_KID"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "\"I love you, buddy.\"",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "DAD"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 1.3,
+      "delivery": "slow",
+      "hud": "DAD: 5 FT 9"
+    },
+    {
+      "line": "Eleven inches. Every birthday. The night I broke my arm. Every time I thought he didn't.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "So I opened my eyes.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 0.7
+    },
+    {
+      "line": "\"I love you too, Dad.\"",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID",
+        "DAD"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "night",
+      "delivery": "slow",
+      "overlay": "LEO: -1 INCH"
+    },
+    {
+      "line": "Now we're both getting shorter.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "DAD",
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "morning",
+      "pause_before": 0.6
+    },
+    {
+      "line": "Grandma used to say that at this rate, we'd meet in the middle.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "DAD",
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "slow_push_in",
+      "time": "morning",
+      "pause_before": 0.4
+    },
+    {
+      "line": "She said it to me, right before her last \"I love you.\"",
+      "set": "HOUSE_PORCH",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "dawn",
+      "pause_before": 1.0
+    }
+  ],
+  "caption": "He said it every time. I was just asleep.",
+  "hashtags": [
+    "inthisworld",
+    "3danimation",
+    "sadstory",
+    "dad",
+    "animation"
+  ],
+  "account": "in-this-world",
+  "end_card": "Rewatch it.\nListen to how Leo talks about Grandma."
+}

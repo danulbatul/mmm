@@ -1,0 +1,207 @@
+{
+  "title": "The Bow",
+  "rule": "on your last day, every dog you pass sits down and bows its head",
+  "twist": "The street dogs were bowing to Pepper, not Mom. Pepper spent its last day with the person it loved most.",
+  "narration": "In this town, on your last day, every dog you pass sits down and bows its head. Nobody knows why. They just know. So the town has one rule. If the dogs bow, you don't say a word. I'm Mia. That morning, Mom walked our dog Pepper down Main Street. And every single dog sat down. Every one of them. Bowed. Mom didn't notice. She was laughing at Pepper chasing a leaf. I skipped school. I said I was sick. Mom made me grilled cheese and cut it into triangles, like when I was six. We walked to the field behind our house. Pepper wouldn't leave her side. Not once. Not even for the ball. I kept staring at Mom, trying to remember her face. At sunset, an old man walked his dog past our fence. His dog sat. Bowed. Then it walked right up to Pepper, and touched noses. Pepper looked at me. Then she climbed into Mom's lap, and closed her eyes. Mom stroked her ears until it got dark. And Pepper never opened them again.",
+  "shots": [
+    {
+      "line": "In this town, on your last day, every dog you pass sits down and bows its head.",
+      "set": "STREET",
+      "characters": [
+        "DOG",
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "morning"
+    },
+    {
+      "line": "Nobody knows why. They just know.",
+      "set": "STREET",
+      "characters": [
+        "DOG"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "morning"
+    },
+    {
+      "line": "So the town has one rule. If the dogs bow, you don't say a word.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "slow_pan",
+      "time": "morning"
+    },
+    {
+      "line": "I'm Mia. That morning, Mom walked our dog Pepper down Main Street.",
+      "set": "STREET",
+      "characters": [
+        "MOM",
+        "DOG"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "morning",
+      "hud": "DOGS BOWED: 0"
+    },
+    {
+      "line": "And every single dog sat down. Every one of them. Bowed.",
+      "set": "STREET",
+      "characters": [
+        "DOG",
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "slow_pan",
+      "time": "morning",
+      "hud": "DOGS BOWED: 9",
+      "overlay": "EVERY. SINGLE. DOG."
+    },
+    {
+      "line": "Mom didn't notice. She was laughing at Pepper chasing a leaf.",
+      "set": "STREET",
+      "characters": [
+        "MOM",
+        "DOG"
+      ],
+      "expression": "laughing",
+      "camera": "static",
+      "time": "morning"
+    },
+    {
+      "line": "I skipped school. I said I was sick.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "morning"
+    },
+    {
+      "line": "Mom made me grilled cheese and cut it into triangles, like when I was six.",
+      "set": "HOUSE_KITCHEN",
+      "characters": [
+        "MOM",
+        "NARRATOR_TEEN",
+        "DOG"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "We walked to the field behind our house.",
+      "set": "FIELD_SUNSET",
+      "characters": [
+        "MOM",
+        "NARRATOR_TEEN",
+        "DOG"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "day"
+    },
+    {
+      "line": "Pepper wouldn't leave her side. Not once. Not even for the ball.",
+      "set": "FIELD_SUNSET",
+      "characters": [
+        "MOM",
+        "DOG"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "I kept staring at Mom, trying to remember her face.",
+      "set": "FIELD_SUNSET",
+      "characters": [
+        "NARRATOR_TEEN"
+      ],
+      "expression": "sad",
+      "camera": "slow_push_in",
+      "time": "sunset"
+    },
+    {
+      "line": "At sunset, an old man walked his dog past our fence. His dog sat. Bowed.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "TOWNSPERSON",
+        "DOG"
+      ],
+      "expression": "neutral",
+      "camera": "static",
+      "time": "sunset",
+      "hud": "DOGS BOWED: 10"
+    },
+    {
+      "line": "Then it walked right up to Pepper, and touched noses.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "DOG"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "sunset"
+    },
+    {
+      "line": "Pepper looked at me.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "DOG",
+        "NARRATOR_TEEN"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "sunset",
+      "pause_before": 1.2,
+      "delivery": "slow"
+    },
+    {
+      "line": "Then she climbed into Mom's lap, and closed her eyes.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "MOM",
+        "DOG"
+      ],
+      "expression": "sad",
+      "camera": "slow_push_in",
+      "time": "sunset"
+    },
+    {
+      "line": "Mom stroked her ears until it got dark.",
+      "set": "HOUSE_PORCH",
+      "characters": [
+        "MOM",
+        "DOG",
+        "NARRATOR_TEEN"
+      ],
+      "expression": "crying",
+      "camera": "wide_establishing",
+      "time": "night"
+    },
+    {
+      "line": "And Pepper never opened them again.",
+      "set": "NIGHT_SKY",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_pan",
+      "time": "night",
+      "pause_before": 1.0
+    }
+  ],
+  "caption": "The dogs were never bowing to Mom.",
+  "hashtags": [
+    "inthistown",
+    "3danimation",
+    "sadstory",
+    "dog",
+    "animation"
+  ],
+  "account": "in-this-town",
+  "end_card": "Rewatch it.\nWatch Pepper."
+}

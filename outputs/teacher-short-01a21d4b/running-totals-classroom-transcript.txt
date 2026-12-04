@@ -1,0 +1,22 @@
+Did Daily Orders Rise?
+Timed transcript for the 24-second classroom video
+
+0:00–0:06
+A line graph shows the number of orders received so far. The total rises
+from 20 orders at the end of Day 1 to 32 at the end of Day 2 and 40 at
+the end of Day 3. Did each day get busier?
+
+0:06–0:12
+The running total includes orders from earlier days. The video shows
+20 plus 12 plus 8 equals 40. Day 3 added 8 orders, found by subtracting
+the Day 2 total of 32 from the Day 3 total of 40.
+
+0:12–0:18
+Two graphs use the same vertical scale, from 0 to 40 orders. On the left,
+the running total rises across the three days from 20 to 32 to 40.
+On the right, the daily bars get shorter. The store received 20 new
+orders on Day 1, 12 on Day 2, and 8 on Day 3.
+
+0:18–0:24
+Both graphs stay on screen. Each day was quieter than the day before.
+The running total still rose because each day added some new orders.

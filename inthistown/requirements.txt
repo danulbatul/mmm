@@ -1,0 +1,6 @@
+edge-tts>=7.0
+numpy>=2.0
+# only for analyze_reel.py
+faster-whisper>=1.1
+yt-dlp
+# also needs ffmpeg on PATH (winget install Gyan.FFmpeg) and, for generate_stories.py, Ollama

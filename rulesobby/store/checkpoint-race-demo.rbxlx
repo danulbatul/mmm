@@ -1,0 +1,555 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <External>null</External>
+  <External>nil</External>
+  <Item class="Workspace" referent="RBX1">
+    <Properties>
+      <string name="Name">Workspace</string>
+    </Properties>
+    <Item class="Model" referent="RBX2">
+      <Properties>
+        <string name="Name">Checkpoint Race</string>
+      </Properties>
+      <Item class="Configuration" referent="RBX3">
+        <Properties>
+          <string name="Name">Settings</string>
+        </Properties>
+        <Item class="StringValue" referent="RBX4">
+          <Properties>
+            <string name="Name">SaveKey</string>
+            <string name="Value" />
+          </Properties>
+        </Item>
+        <Item class="NumberValue" referent="RBX5">
+          <Properties>
+            <string name="Name">MinRunSeconds</string>
+            <double name="Value">3</double>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Folder" referent="RBX6">
+        <Properties>
+          <string name="Name">Checkpoints</string>
+        </Properties>
+        <Item class="SpawnLocation" referent="RBX7">
+          <Properties>
+            <string name="Name">1</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanTouch">true</bool>
+            <bool name="CanCollide">true</bool>
+            <CoordinateFrame name="CFrame">
+              <X>0</X>
+              <Y>24</Y>
+              <Z>0</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <Vector3 name="size">
+              <X>13</X>
+              <Y>1</Y>
+              <Z>12</Z>
+            </Vector3>
+            <Color3uint8 name="Color3uint8">4280847756</Color3uint8>
+            <bool name="Neutral">true</bool>
+            <float name="Duration">0</float>
+          </Properties>
+        </Item>
+        <Item class="SpawnLocation" referent="RBX8">
+          <Properties>
+            <string name="Name">2</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanTouch">true</bool>
+            <bool name="CanCollide">true</bool>
+            <CoordinateFrame name="CFrame">
+              <X>0</X>
+              <Y>24</Y>
+              <Z>-24</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <Vector3 name="size">
+              <X>13</X>
+              <Y>1</Y>
+              <Z>12</Z>
+            </Vector3>
+            <Color3uint8 name="Color3uint8">4280847756</Color3uint8>
+            <bool name="Neutral">true</bool>
+            <float name="Duration">0</float>
+          </Properties>
+        </Item>
+        <Item class="SpawnLocation" referent="RBX9">
+          <Properties>
+            <string name="Name">3</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanTouch">true</bool>
+            <bool name="CanCollide">true</bool>
+            <CoordinateFrame name="CFrame">
+              <X>0</X>
+              <Y>24</Y>
+              <Z>-48</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <Vector3 name="size">
+              <X>13</X>
+              <Y>1</Y>
+              <Z>12</Z>
+            </Vector3>
+            <Color3uint8 name="Color3uint8">4280847756</Color3uint8>
+            <bool name="Neutral">true</bool>
+            <float name="Duration">0</float>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Folder" referent="RBX10">
+        <Properties>
+          <string name="Name">Demo Course</string>
+        </Properties>
+        <Item class="Part" referent="RBX11">
+          <Properties>
+            <string name="Name">Bridge 1</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanTouch">true</bool>
+            <bool name="CanCollide">true</bool>
+            <CoordinateFrame name="CFrame">
+              <X>0</X>
+              <Y>24</Y>
+              <Z>-12</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <Vector3 name="size">
+              <X>5</X>
+              <Y>1</Y>
+              <Z>8</Z>
+            </Vector3>
+            <Color3uint8 name="Color3uint8">4283590533</Color3uint8>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="RBX12">
+          <Properties>
+            <string name="Name">Bridge 2</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanTouch">true</bool>
+            <bool name="CanCollide">true</bool>
+            <CoordinateFrame name="CFrame">
+              <X>0</X>
+              <Y>24</Y>
+              <Z>-36</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <Vector3 name="size">
+              <X>5</X>
+              <Y>1</Y>
+              <Z>8</Z>
+            </Vector3>
+            <Color3uint8 name="Color3uint8">4283590533</Color3uint8>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="RBX13">
+          <Properties>
+            <string name="Name">Bridge 3</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanTouch">true</bool>
+            <bool name="CanCollide">true</bool>
+            <CoordinateFrame name="CFrame">
+              <X>0</X>
+              <Y>24</Y>
+              <Z>-60</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <Vector3 name="size">
+              <X>5</X>
+              <Y>1</Y>
+              <Z>8</Z>
+            </Vector3>
+            <Color3uint8 name="Color3uint8">4283590533</Color3uint8>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX14">
+        <Properties>
+          <string name="Name">Finish</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanTouch">true</bool>
+          <bool name="CanCollide">true</bool>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>24</Y>
+            <Z>-72</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Vector3 name="size">
+            <X>13</X>
+            <Y>1</Y>
+            <Z>12</Z>
+          </Vector3>
+          <Color3uint8 name="Color3uint8">4292125769</Color3uint8>
+        </Properties>
+      </Item>
+      <Item class="RemoteEvent" referent="RBX15">
+        <Properties>
+          <string name="Name">RestartRace</string>
+        </Properties>
+      </Item>
+      <Item class="ScreenGui" referent="RBX16">
+        <Properties>
+          <string name="Name">RaceHud</string>
+          <bool name="ResetOnSpawn">false</bool>
+        </Properties>
+        <Item class="LocalScript" referent="RBX17">
+          <Properties>
+            <string name="Name">Hud</string>
+            <ProtectedString name="Source">local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local gui = script.Parent
+
+local panel = Instance.new("Frame")
+panel.Name = "RacePanel"
+panel.AnchorPoint = Vector2.new(0.5, 0)
+panel.Position = UDim2.new(0.5, 0, 0, 8)
+panel.Size = UDim2.new(0.94, 0, 0, 90)
+panel.BackgroundColor3 = Color3.fromRGB(20, 28, 40)
+panel.BorderSizePixel = 0
+panel.Parent = gui
+local limits = Instance.new("UISizeConstraint")
+limits.MaxSize = Vector2.new(460, 90)
+limits.Parent = panel
+local corner = Instance.new("UICorner")
+corner.CornerRadius = UDim.new(0, 10)
+corner.Parent = panel
+
+local summary = Instance.new("TextLabel")
+summary.Name = "Summary"
+summary.BackgroundTransparency = 1
+summary.Position = UDim2.fromOffset(12, 8)
+summary.Size = UDim2.new(1, -122, 0, 42)
+summary.Font = Enum.Font.GothamBold
+summary.TextColor3 = Color3.fromRGB(240, 246, 255)
+summary.TextSize = 15
+summary.TextWrapped = true
+summary.TextXAlignment = Enum.TextXAlignment.Left
+summary.Parent = panel
+
+local result = summary:Clone()
+result.Name = "Result"
+result.Position = UDim2.fromOffset(12, 51)
+result.Size = UDim2.new(1, -24, 0, 32)
+result.TextColor3 = Color3.fromRGB(158, 233, 221)
+result.TextSize = 13
+result.Parent = panel
+
+local restart = Instance.new("TextButton")
+restart.Name = "Restart"
+restart.AnchorPoint = Vector2.new(1, 0)
+restart.Position = UDim2.new(1, -8, 0, 8)
+restart.Size = UDim2.fromOffset(96, 42)
+restart.BackgroundColor3 = Color3.fromRGB(28, 82, 85)
+restart.BorderSizePixel = 0
+restart.Font = Enum.Font.GothamBold
+restart.TextColor3 = Color3.fromRGB(248, 255, 255)
+restart.TextSize = 14
+restart.Text = "New run"
+restart.Parent = panel
+corner:Clone().Parent = restart
+
+restart.Activated:Connect(function()
+	local remote = gui.RestartRemote.Value
+	if remote then remote:FireServer() end
+end)
+
+repeat
+	local started = player:GetAttribute("RaceStartedAt") or 0
+	local elapsed = if started &gt; 0 then string.format("%.1f s", math.max(0, workspace:GetServerTimeNow() - started)) else "—"
+	local stage = player:GetAttribute("RaceStage") or 1
+	local stages = player:GetAttribute("RaceStages") or 1
+	local best = player:GetAttribute("RaceBestMs") or 0
+	local bestText = if best &gt; 0 then string.format("%.2f s", best / 1000) else "—"
+	summary.Text = string.format("Checkpoint %d/%d  ·  %s\nBest %s", stage, stages, elapsed, bestText)
+	local message = player:GetAttribute("RaceResult") or ""
+	if message == "" then
+		message = if started &gt; 0 then "Touch checkpoints in order, then reach the finish." else "Press New run to start from the first pad."
+	end
+	result.Text = message
+until not task.wait(0.1) or not gui.Parent
+</ProtectedString>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Script" referent="RBX18">
+        <Properties>
+          <string name="Name">Server</string>
+          <ProtectedString name="Source">local Players = game:GetService("Players")
+local DataStoreService = game:GetService("DataStoreService")
+
+local kit = script.Parent
+local markers = kit.Checkpoints:GetChildren()
+local pads = {}
+for _, marker in markers do
+	local index = tonumber(marker.Name)
+	assert(marker:IsA("SpawnLocation") and index and index % 1 == 0
+		and index &gt;= 1 and index &lt;= #markers and not pads[index], "Use sequentially numbered SpawnLocations")
+	assert(marker.Neutral and marker.Anchored and marker.CanTouch, "Checkpoints must be neutral, anchored and touchable")
+	pads[index] = marker
+end
+assert(#pads &gt;= 2, "Add a start and at least one checkpoint")
+
+local storeName = kit.Settings.SaveKey.Value
+local store = if storeName == "" then nil else DataStoreService:GetDataStore(storeName)
+local minimum = math.max(0, kit.Settings.MinRunSeconds.Value)
+local Race = require(script.Race)
+local sessions = {}
+local pending = 0
+
+local function reflect(player, session)
+	player:SetAttribute("RaceStage", session.stage)
+	player:SetAttribute("RaceStartedAt", session.startedAt)
+	player:SetAttribute("RaceBestMs", session.bestMs)
+	player:SetAttribute("RaceResult", session.result)
+	player.RespawnLocation = pads[session.stage]
+end
+
+local function moveToPad(player, pad)
+	local character = player.Character
+	local root = character and character:FindFirstChild("HumanoidRootPart")
+	if not root then return end
+	local position = pad.Position + Vector3.new(0, pad.Size.Y / 2 + 3.5, 0)
+	character:PivotTo(CFrame.lookAt(position, position + pad.CFrame.LookVector))
+	root.AssemblyLinearVelocity = Vector3.zero
+	root.AssemblyAngularVelocity = Vector3.zero
+end
+
+local function save(player, session)
+	if not store or not session.dirty then return end
+	local snapshot = { furthest = session.furthest, bestMs = session.bestMs }
+	pending += 1
+	local ok = pcall(function()
+		store:UpdateAsync(tostring(player.UserId), function(previous)
+			return Race.merge(previous, snapshot, #pads)
+		end)
+	end)
+	pending -= 1
+	if ok and session.furthest == snapshot.furthest and session.bestMs == snapshot.bestMs then
+		session.dirty = false
+	end
+end
+
+local function join(player)
+	if sessions[player] then return end
+	local session = Race.new(nil, #pads)
+	sessions[player] = session
+	player.RespawnLocation = pads[1]
+	local initialCharacter = player.Character
+	if store then
+		local ok, data = pcall(store.GetAsync, store, tostring(player.UserId))
+		if sessions[player] ~= session then return end
+		if ok then
+			Race.load(session, data, #pads)
+		else
+			warn("Checkpoint Race: save data unavailable for " .. player.UserId)
+		end
+	end
+	session.ready = true
+	player:SetAttribute("RaceStages", #pads)
+	reflect(player, session)
+	if initialCharacter or session.stage &gt; 1 then moveToPad(player, pads[session.stage]) end
+	local gui = kit.RaceHud:Clone()
+	local restartTarget = Instance.new("ObjectValue")
+	restartTarget.Name = "RestartRemote"
+	restartTarget.Value = kit.RestartRace
+	restartTarget.Parent = gui
+	gui.Parent = player:WaitForChild("PlayerGui")
+end
+
+local function identify(hit)
+	local character = hit:FindFirstAncestorOfClass("Model")
+	local player = character and Players:GetPlayerFromCharacter(character)
+	local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+	local session = player and sessions[player]
+	if player and session and session.ready and humanoid and humanoid.Health &gt; 0 then
+		return player, session
+	end
+end
+
+for index, pad in pads do
+	pad.Touched:Connect(function(hit)
+		local player, session = identify(hit)
+		if session and Race.touch(session, index, workspace:GetServerTimeNow()) then
+			reflect(player, session)
+		end
+	end)
+end
+
+kit.Finish.Touched:Connect(function(hit)
+	local player, session = identify(hit)
+	if session and Race.finish(session, #pads, minimum, workspace:GetServerTimeNow()) then
+		reflect(player, session)
+	end
+end)
+
+kit.RestartRace.OnServerEvent:Connect(function(player)
+	local session = sessions[player]
+	if not session or not session.ready then return end
+	local now = workspace:GetServerTimeNow()
+	if now - session.restartedAt &lt; 1 then return end
+	session.restartedAt = now
+	Race.restart(session)
+	reflect(player, session)
+	moveToPad(player, pads[1])
+end)
+
+Players.PlayerAdded:Connect(join)
+Players.PlayerRemoving:Connect(function(player)
+	local session = sessions[player]
+	sessions[player] = nil
+	if session then save(player, session) end
+end)
+for _, player in Players:GetPlayers() do task.spawn(join, player) end
+
+if store then
+	task.spawn(function()
+		while task.wait(45) do
+			for player, session in sessions do task.spawn(save, player, session) end
+		end
+	end)
+	game:BindToClose(function()
+		for player, session in sessions do task.spawn(save, player, session) end
+		local deadline = os.clock() + 25
+		while pending &gt; 0 and os.clock() &lt; deadline do task.wait() end
+	end)
+end
+</ProtectedString>
+        </Properties>
+        <Item class="ModuleScript" referent="RBX19">
+          <Properties>
+            <string name="Name">Race</string>
+            <ProtectedString name="Source">local Race = {}
+
+local function nonnegative(value)
+	if type(value) ~= "number" or value ~= value or value == math.huge or value &lt;= 0 then return 0 end
+	return math.floor(value)
+end
+
+function Race.merge(previous, snapshot, stages)
+	local record = if type(previous) == "table" then table.clone(previous) else {}
+	local oldBest = nonnegative(record.bestMs)
+	local newBest = nonnegative(snapshot.bestMs)
+	record.bestMs = if oldBest == 0 then newBest elseif newBest == 0 then oldBest else math.min(oldBest, newBest)
+	-- Preserve higher unlocks if the course is shortened temporarily.
+	record.furthest = math.max(1, nonnegative(record.furthest), math.min(stages, nonnegative(snapshot.furthest)))
+	return record
+end
+
+function Race.load(session, saved, stages)
+	local record = Race.merge(saved, {}, stages)
+	session.furthest = math.min(stages, record.furthest)
+	session.stage = session.furthest
+	session.bestMs = record.bestMs
+end
+
+function Race.new(saved, stages)
+	local session = { startedAt = 0, result = "", restartedAt = -math.huge }
+	Race.load(session, saved, stages)
+	return session
+end
+
+function Race.touch(session, index, now)
+	if index == 1 and session.stage == 1 and session.startedAt == 0 and session.result == "" then
+		session.startedAt = now
+		return true
+	end
+	if index ~= session.stage + 1 or session.result ~= "" then return false end
+	session.stage = index
+	if index &gt; session.furthest then
+		session.furthest = index
+		session.dirty = true
+	end
+	return true
+end
+
+function Race.finish(session, stages, minimum, now)
+	if session.stage ~= stages or session.result ~= "" then return false end
+	local elapsed = now - session.startedAt
+	if session.startedAt == 0 then
+		session.result = "Practice clear. Restart to time a full run."
+	elseif elapsed &lt; minimum or elapsed &lt;= 0 then
+		session.result = "Clear below the minimum time. Restart for a timed run."
+	else
+		local ms = math.max(1, math.floor(elapsed * 1000 + 0.5))
+		session.result = string.format("Clear in %.2f s", ms / 1000)
+		if session.bestMs == 0 or ms &lt; session.bestMs then
+			session.bestMs = ms
+			session.dirty = true
+			session.result = session.result .. "  ·  Personal best"
+		end
+	end
+	session.startedAt = 0
+	return true
+end
+
+function Race.restart(session)
+	session.stage = 1
+	session.startedAt = 0
+	session.result = ""
+end
+
+return Race
+</ProtectedString>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+  </Item>
+</roblox>

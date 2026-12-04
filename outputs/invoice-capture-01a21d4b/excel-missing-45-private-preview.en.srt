@@ -1,0 +1,18 @@
+1
+00:00:00,170 --> 00:00:02,950
+Excel skipped forty-five dollars.
+
+2
+00:00:03,200 --> 00:00:07,500
+The sum formula includes all three invoice amounts.
+
+3
+00:00:08,200 --> 00:00:14,650
+Select cell B4. Forty-five is stored as text,
+so the sum ignores it.
+
+4
+00:00:15,200 --> 00:00:22,500
+Convert it to a number. The same formula
+now gives two hundred and fifty dollars.
+

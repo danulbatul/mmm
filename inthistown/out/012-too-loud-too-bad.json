@@ -1,0 +1,413 @@
+{
+  "title": "Too Loud, Too Bad",
+  "shape": "D",
+  "rule": "loud noise cracks the dome glass, and three meter rings get you put outside",
+  "twist": "Part 1. Pip (5) gets her third ring laughing at thunder; Blue swaps meters to take her place. Public countdown at the vent. Pip sings and the old crack above the square spreads. Planted for part 2: weeds grow under the crack (outside may not be deadly), the swapped meters, Mom went outside after Dad.",
+  "narration": "I was screaming into my pillow when the Shusher kicked our door in. You see, our city lives under an old glass dome. Loud noises crack it. So there's one law. Nothing louder than a whisper. They call me Blue. Full names are too loud. And this is Pip. My sister. She's five. Pip is the loudest thing under the dome. Every kid wears a brass meter on their chest. Too loud, and it rings. Three rings, and they put you outside. Nobody comes back from outside. Weddings here are just two people nodding really hard. Sneezing is the number one cause of death. Mom and Dad went outside two years ago. Dad sneezed. Mom went after him. So it's just me and Pip. I sewed pillows into all her pajamas. Pip has two rings. One for laughing at a cat. One for singing in the bath. Tonight, there was thunder outside the dome. Pip loves thunder. She laughed. Just once. Her meter rang. That's why I was screaming into my pillow. Then I heard boots on the stairs. So I did the only thing I could. I swapped our meters. Mine had zero rings. Hers had three. The Shusher tapped my chest. \"Three rings, Blue.\" Then he smiled. \"Too loud, too bad.\" He walked me to the town square. The whole city came to watch. Nobody said a thing. Saying things is loud. In the middle of the square is the vent. A door to outside. Right above it is a crack in the glass. It's been there since before I was born. Weeds grow under it. Green ones. The Shusher started the countdown. \"Three minutes.\" I found Pip in the crowd. She was wearing my meter. It was way too big. \"Two minutes.\" I mouthed it, so nothing would ring. \"Stay quiet, Pip.\" \"One minute.\" The vent door hissed open. \"Too loud, too bad,\" the Shusher told the crowd. And then Pip took a breath. A big one. She sang. The bath song. Louder than thunder. Above us, the crack grew. One line. Then ten. Then a hundred. The Shusher went white. And Pip took another breath.",
+  "shots": [
+    {
+      "line": "I was screaming into my pillow when the Shusher kicked our door in.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID",
+        "VILLAIN"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "You see, our city lives under an old glass dome. Loud noises crack it.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "CROWD"
+      ],
+      "expression": "neutral",
+      "camera": "wide_establishing",
+      "time": "day"
+    },
+    {
+      "line": "So there's one law. Nothing louder than a whisper.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "day",
+      "overlay": "WHISPER ONLY"
+    },
+    {
+      "line": "They call me Blue. Full names are too loud.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "And this is Pip. My sister. She's five.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "SIBLING_KID",
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "wide_establishing",
+      "time": "day"
+    },
+    {
+      "line": "Pip is the loudest thing under the dome.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "laughing",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "Every kid wears a brass meter on their chest. Too loud, and it rings.",
+      "set": "STREET",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "Three rings, and they put you outside. Nobody comes back from outside.",
+      "set": "STREET",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "day",
+      "overlay": "3 RINGS = OUTSIDE"
+    },
+    {
+      "line": "Weddings here are just two people nodding really hard.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "CROWD"
+      ],
+      "expression": "laughing",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "Sneezing is the number one cause of death.",
+      "set": "STREET",
+      "characters": [
+        "TOWNSPERSON"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "day"
+    },
+    {
+      "line": "Mom and Dad went outside two years ago. Dad sneezed. Mom went after him.",
+      "set": "HOUSE_LIVING_ROOM",
+      "characters": [],
+      "expression": "sad",
+      "camera": "slow_push_in",
+      "time": "day",
+      "pause_before": 0.5
+    },
+    {
+      "line": "So it's just me and Pip. I sewed pillows into all her pajamas.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID",
+        "SIBLING_KID"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "night"
+    },
+    {
+      "line": "Pip has two rings.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "night",
+      "hud": "PIP: 2 RINGS"
+    },
+    {
+      "line": "One for laughing at a cat. One for singing in the bath.",
+      "set": "BATHROOM",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "laughing",
+      "camera": "static",
+      "time": "day"
+    },
+    {
+      "line": "Tonight, there was thunder outside the dome. Pip loves thunder.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "smile",
+      "camera": "slow_push_in",
+      "time": "night",
+      "pause_before": 0.5
+    },
+    {
+      "line": "She laughed. Just once.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "laughing",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "Her meter rang.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "shocked",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 1.0,
+      "hud": "PIP: 3 RINGS",
+      "overlay": "DING"
+    },
+    {
+      "line": "That's why I was screaming into my pillow.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "Then I heard boots on the stairs. So I did the only thing I could.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "scared",
+      "camera": "static",
+      "time": "night"
+    },
+    {
+      "line": "I swapped our meters. Mine had zero rings. Hers had three.",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "NARRATOR_KID",
+        "SIBLING_KID"
+      ],
+      "expression": "scared",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "The Shusher tapped my chest. \"Three rings, Blue.\"",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "VILLAIN",
+        "NARRATOR_KID"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "night",
+      "hud": "BLUE: 3 RINGS"
+    },
+    {
+      "line": "Then he smiled. \"Too loud, too bad.\"",
+      "set": "HOUSE_BEDROOM",
+      "characters": [
+        "VILLAIN"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "He walked me to the town square. The whole city came to watch.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "VILLAIN",
+        "NARRATOR_KID",
+        "CROWD"
+      ],
+      "expression": "sad",
+      "camera": "wide_establishing",
+      "time": "night"
+    },
+    {
+      "line": "Nobody said a thing. Saying things is loud.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "CROWD"
+      ],
+      "expression": "neutral",
+      "camera": "slow_pan",
+      "time": "night"
+    },
+    {
+      "line": "In the middle of the square is the vent. A door to outside.",
+      "set": "TOWN_SQUARE",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "night"
+    },
+    {
+      "line": "Right above it is a crack in the glass. It's been there since before I was born.",
+      "set": "NIGHT_SKY",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_pan",
+      "time": "night"
+    },
+    {
+      "line": "Weeds grow under it. Green ones.",
+      "set": "TOWN_SQUARE",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "The Shusher started the countdown. \"Three minutes.\"",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "VILLAIN"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "night",
+      "hud": "3:00"
+    },
+    {
+      "line": "I found Pip in the crowd. She was wearing my meter. It was way too big.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "SIBLING_KID",
+        "CROWD"
+      ],
+      "expression": "sad",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "\"Two minutes.\"",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "VILLAIN"
+      ],
+      "expression": "smile",
+      "camera": "close_up",
+      "time": "night",
+      "hud": "2:00"
+    },
+    {
+      "line": "I mouthed it, so nothing would ring. \"Stay quiet, Pip.\"",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "NARRATOR_KID"
+      ],
+      "expression": "crying",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "\"One minute.\" The vent door hissed open.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "VILLAIN",
+        "NARRATOR_KID"
+      ],
+      "expression": "scared",
+      "camera": "wide_establishing",
+      "time": "night",
+      "hud": "1:00"
+    },
+    {
+      "line": "\"Too loud, too bad,\" the Shusher told the crowd.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "VILLAIN",
+        "CROWD"
+      ],
+      "expression": "smile",
+      "camera": "static",
+      "time": "night"
+    },
+    {
+      "line": "And then Pip took a breath. A big one.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "neutral",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 1.0
+    },
+    {
+      "line": "She sang. The bath song. Louder than thunder.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "SIBLING_KID",
+        "CROWD"
+      ],
+      "expression": "crying",
+      "camera": "slow_push_in",
+      "time": "night",
+      "overlay": "LOUDER THAN THUNDER"
+    },
+    {
+      "line": "Above us, the crack grew. One line. Then ten. Then a hundred.",
+      "set": "NIGHT_SKY",
+      "characters": [],
+      "expression": "neutral",
+      "camera": "slow_push_in",
+      "time": "night"
+    },
+    {
+      "line": "The Shusher went white.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "VILLAIN"
+      ],
+      "expression": "scared",
+      "camera": "close_up",
+      "time": "night"
+    },
+    {
+      "line": "And Pip took another breath.",
+      "set": "TOWN_SQUARE",
+      "characters": [
+        "SIBLING_KID"
+      ],
+      "expression": "angry",
+      "camera": "close_up",
+      "time": "night",
+      "pause_before": 0.6
+    }
+  ],
+  "caption": "She's five. She doesn't know how to be quiet.",
+  "hashtags": [
+    "3dstory",
+    "3danimation",
+    "sadstory",
+    "sister",
+    "animation"
+  ],
+  "account": "the-dome",
+  "end_card": "Stop Pip, or sing with her?\nTell me in the comments."
+}
